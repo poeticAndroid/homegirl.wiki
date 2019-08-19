@@ -1,5 +1,3 @@
-Audio API
-=========
 The audio system of Homegirl consists of 4 digital 8-bit channels (numbered 0 to 3) evenly spread between left and right speaker.
 
     L[0...1...2...3]R
