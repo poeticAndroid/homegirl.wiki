@@ -1,0 +1,44 @@
+Homegirl and load and save frames from GIF animations. Each frame has its own palette (converted from 24 to 12 bit colors) and exposure duration. Since the screen can only show up to 256 colors at once, GIF files that depend on accumulating palettes will not work.
+
+Creating and managing images
+----------------------------
+**`image.new(width, height, colorbits): img`**  
+Create a blank image with given width, height and [colorbits](view) and return it.
+
+**`image.load(filename[, maxframes]): img[]`**  
+Read a GIF file and return a table of its frames.
+
+**`image.save(filename, img[]): success`**  
+Write a given table of images to a GIF file and return `true` if succesful.
+
+**`image.size(img): width, height`**  
+Get the width and height of a given image.
+
+**`image.duration(img): milliseconds`**  
+Get the exposure time of a given image.
+
+**`image.forget(img)`**  
+Erase image from memory.
+
+Drawing images
+--------------
+These functions require that a [screen or other viewport](view) is created and active.
+
+**`image.copymode([mode]): mode`**  
+Get/set the current copy mode of the active viewport.
+
+0 = copy all pixels  
+1 = copy all but background pixels  
+2 = draw all but background pixels in foreground color
+
+**`image.draw(img, x, y, imgx, imgy, width, height)`**  
+Draw a given portion of given image to a given spot on the active viewport.
+
+**`image.copy(img, x, y, imgx, imgy, width, height)`**  
+Copy a given portion of the active viewport to a given spot on given image. (Copy mode will always be 0 here.)
+
+**`image.usepalette(img)`**  
+Copy the palette from a given image to the active screen. This only works if a screen is active.
+
+**`image.copypalette(img)`**  
+Copy the palette from the active screen to given image.
