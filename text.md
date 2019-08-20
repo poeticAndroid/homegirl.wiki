@@ -12,6 +12,8 @@ Forget about that font.
 
 Printing text on the screen
 ---------------------------
+These functions require that a [screen or other viewport](view) is created and active.
+
 **`text.copymode([mode]): mode`**  
 Get/set the [copy mode](image) regarding text. this is `2` by default.
 
