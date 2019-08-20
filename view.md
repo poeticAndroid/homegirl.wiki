@@ -3,7 +3,7 @@ The display system of Homegirl consists of a tree of viewports. The top level of
 Creating and removing viewports
 -------------------------------
 **`view.newscreen(mode, colorbits): view`**  
-Create a new screen in given screen mode and colorbits. The number of colors will be 2 raised to the power of `colorbits`.
+Create a new screen in given screen mode and colorbits, make it active and return it. The number of colors will be 2 raised to the power of `colorbits`.
 
 Mode | Width | Height | | Mode | Width | Height
 -----|-------|--------|-|------|-------|-------
@@ -25,7 +25,7 @@ Mode | Width | Height | | Mode | Width | Height
   15 |   640 |    360 | |   31 |   640 |   480
 
 **`view.new(parentview, left, top, width, height): view`**  
-Create a new subviewport to given parent viewport and return it. If `parentview` is `nil`, then the viewport will be created on the main screen.
+Create a new subviewport to given parent viewport, make it active and return it. If `parentview` is `nil`, then the viewport will be created on the main screen.
 
 **`view.remove(view)`**  
 Remove and forget about given viewport.
