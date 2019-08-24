@@ -9,6 +9,12 @@ Get a list of all environment variables on the system.
 **`sys.env(key[, value]): value`**  
 Get/set a given environment variable on the system.
 
+**`sys.time(): hour, minute, second, UTCoffset`**  
+Get the current local time.
+
+**`sys.date(): year, month, date, weekday`**  
+Get the current local date.
+
 **`sys.exit([code])`**  
 End the program with given exitcode when this step is done. This will call the `_shutdown` function with the given exitcode.
 
