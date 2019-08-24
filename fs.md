@@ -8,6 +8,15 @@ Return `true` if given filename refers to an existing file.
 **`fs.isdir(filename): confirmed`**  
 Return `true` if given filename refers to an existing directory.
 
+**`fs.size(filename): bytes`**  
+Return the size of a given file in bytes.
+
+**`fs.time(filename): hour, minute, second, UTCoffset`**  
+Return the local time a given file was last modified.
+
+**`fs.date(filename): year, month, date, weekday`**  
+Return the local date a given file was last modified.
+
 **`fs.read(filename): string`**  
 Read given filename and return its content as a string.
 
