@@ -14,8 +14,8 @@ Write a given table of images to a GIF file and return `true` if succesful.
 **`image.size(img): width, height`**  
 Get the width and height of a given image.
 
-**`image.duration(img): milliseconds`**  
-Get the exposure time of a given image.
+**`image.duration(img[, milliseconds]): milliseconds`**  
+Get/set the exposure time of a given image.
 
 **`image.forget(img)`**  
 Erase image from memory.
@@ -31,8 +31,11 @@ Get/set the current copy mode of the active viewport.
 1 = copy all but background pixels  
 2 = draw all but background pixels in foreground color
 
-**`image.draw(img, x, y, imgx, imgy, width, height)`**  
-Draw a given portion of given image to a given spot on the active viewport.
+**`image.tri(img, x1,y1, x2,y2, x3,y3, imgx1,imgy1, imgx2,imgy2, imgx3,imgy3)`**  
+Draw a given triangular portion of given image to a given triangular spot on the active viewport.
+
+**`image.draw(img, x, y, imgx, imgy, width, height[, imgwidth, imgheight])`**  
+Draw a given rectangular portion of given image to a given rectangular spot on the active viewport.
 
 **`image.copy(img, x, y, imgx, imgy, width, height)`**  
 Copy a given portion of the active viewport to a given spot on given image. (Copy mode will always be 0 here.)
