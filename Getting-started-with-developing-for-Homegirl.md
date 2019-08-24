@@ -12,3 +12,14 @@ This will be called at regular intervals or (by default) whenever a key/button i
 
 **`_shutdown(exitcode)`**  
 This will only be called if the program exits by itself or another program kills it. It will not be called if there is an error in the program. The `exitcode` parameter is the numeric code that the program exits with. This is usually an error code, if the program didn't succeed at its task, or `0` if it did. If the program was killed, the exit code will be `-1`.
+
+Special constants
+-----------------
+**`_DRIVE`**  
+This will automatically be set to the drive that contains the current program file, regardless of current working directory.
+
+**`_DIR`**  
+This will automatically be set to the directory that contains the current program file, regardless of current working directory.
+
+**`_FILE`**  
+This will automatically be set to the name of the current program file.
