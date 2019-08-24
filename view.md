@@ -52,3 +52,6 @@ Get/set whether given viewport has input focus.
 
 **`view.zindex(view[, index]): index`**  
 Get/set the z-index of given viewport. `0` sends the viewport to the back of its parent. `-1` brings it to the front.
+
+**`view.attribute(view, name[, value]): value`**  
+Get/set a given attribute of a given viewport.
