@@ -2,6 +2,15 @@ The Homegirl filesystem consists of a number of named drives, each of which is m
 
     drivename:directory/subdirectory/filename.ext
 
+**`fs.drives(): drivenames[]`**  
+Get a list of available drives.
+
+**`fs.mount(drive, url): success`**  
+Mount a local or remote drive.
+
+**`fs.unmount(drive[, force]): success`**  
+Unmount a drive. If `force` is `true`, all programs using or originating from that drive will be terminated.
+
 **`fs.isfile(filename): confirmed`**  
 Return `true` if given filename refers to an existing file.
 
@@ -21,16 +30,19 @@ Return the local date a given file was last modified.
 Read given filename and return its content as a string.
 
 **`fs.write(filename, string): success`**  
-Write given string to given filename and return `true` if succesful.
+Write given string to given filename and return `true` if successful.
+
+**`fs.post(filename, request, type): response`**  
+If `filename` is on a webserver, this will perform a `POST` request to it and return the response from it.
+
+**`fs.rename(filename, newname): success`**  
+Rename a file or folder and return `true` if successful.
 
 **`fs.delete(filename): success`**  
 Delete given filename and return `true` if succesful.
 
 **`fs.list(dirname): entries[]`**  
 Read given dirname and return a list of its files and subdirectories (which will end with `/`).
-
-**`fs.drives(): drivenames[]`**  
-Get a list of available drives.
 
 **`fs.cd([dirname]): dirname`**  
 Get/set the current working directory.
