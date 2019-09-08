@@ -18,6 +18,12 @@ Get the current local date.
 **`sys.exit([code])`**  
 End the program with given exitcode when this step is done. This will call the `_shutdown` function with the given exitcode.
 
+**`sys.permissions(drive[, perms]): perms`**  
+Get/set permissions for a given drive.
+
+**`sys.requestedpermissions(drive[, perms]): perms`**  
+Get/set requested permissions for a given drive.
+
 **`sys.exec(filename[, args[][, cwd]]): success`**  
 Load and run given program independently of this program.
 
