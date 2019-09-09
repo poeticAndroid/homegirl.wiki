@@ -9,7 +9,7 @@ Get a list of available drives.
 Mount a local or remote drive.
 
 **`fs.unmount(drive[, force]): success`**  
-Unmount a drive. If `force` is `true`, all programs using or originating from that drive will be terminated.
+Unmount a drive. If `force` is `true`, all programs originating from that drive will be terminated.
 
 **`fs.isfile(filename): confirmed`**  
 Return `true` if given filename refers to an existing file.
