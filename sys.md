@@ -18,14 +18,27 @@ Get the current local date.
 **`sys.exit([code])`**  
 End the program with given exitcode when this step is done. This will call the `_shutdown` function with the given exitcode.
 
-**`sys.permissions(drive[, perms]): perms`**  
-Get/set permissions for a given drive.
-
-**`sys.requestedpermissions(drive[, perms]): perms`**  
-Get/set requested permissions for a given drive.
-
 **`sys.exec(filename[, args[][, cwd]]): success`**  
 Load and run given program independently of this program.
+
+**`sys.permissions(drive[, perms]): perms`**  
+Get/set permissions for a given drive. `perms` is the sum of the corresponding values listed below.
+
+**`sys.requestedpermissions(drive[, perms]): perms`**  
+Get/set requested permissions for a given drive. `perms` is the sum of the corresponding values listed below.
+
+Value | Permission
+------|-----------
+1 | Manage permissions
+2 | Mount local drives
+4 | Mount remote drives
+8 | Unmount other drives
+16 | Manage main screen
+32 | Manage programs
+256 | Read other drives
+512 | Write to other drives
+1024 | Read environment variables
+2048 | Set environment variables
 
 Child programs
 --------------
