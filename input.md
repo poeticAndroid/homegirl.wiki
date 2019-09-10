@@ -20,7 +20,7 @@ Other input
 Get the key that was just pressed in conjunction with Ctrl(unless it's Esc or Tab). This will reset each step.
 
 **`input.mouse(): x, y, btn`**  
-Get the current mouse coordinates relative to the active viewport and any mouse buttons currently pressed.
+Get the current mouse coordinates relative to the active viewport and any mouse buttons currently pressed, if the viewport has focus.
 
 **`input.gamepad([player]): btn`**  
 Get the gamepad state of given player. Player can be either 0, 1 or 2. If player is 0 then the states of both players will be combined.
