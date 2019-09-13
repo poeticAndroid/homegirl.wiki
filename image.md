@@ -27,9 +27,16 @@ These functions require that a [screen or other viewport](view) is created and a
 **`image.copymode([mode]): mode`**  
 Get/set the current copy mode of the active viewport.
 
-0 = copy all pixels  
-1 = copy all but background pixels  
-2 = draw all but background pixels in foreground color
+Mode | Name | Effect
+-----|------|-------
+0 | replace | copy all pixels  
+1 | matte   | copy all but background pixels  
+2 | color   | draw all but background pixels in foreground color
+3 | xor     | XOR source pixels to destination pixels
+4 | min     | lowest color index of source and destination apply
+5 | max     | highest color index of source and destination apply
+6 | add     | sum of source and destination apply
+
 
 **`image.tri(img, x1,y1, x2,y2, x3,y3, imgx1,imgy1, imgx2,imgy2, imgx3,imgy3)`**  
 Draw a given triangular portion of given image to a given triangular spot on the active viewport.
