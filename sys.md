@@ -1,5 +1,14 @@
 System functions.
 
+**`sys.read(): string`**  
+Read text from standard input.
+
+**`sys.write(string)`**  
+Write text to standard output.
+
+**`sys.err(string)`**  
+Write text to standard error output.
+
 **`sys.stepinterval([milliseconds]): milliseconds`**  
 Get/set the minimum amount of time between each stepping of the program. By default this is set to `-1`, which means that the program will only be stepped whenever there is new input.
 
@@ -20,6 +29,9 @@ End the program with given exitcode when this step is done. This will call the `
 
 **`sys.exec(filename[, args[][, cwd]]): success`**  
 Load and run given program independently of this program.
+
+**`sys.killall(programname): count`**  
+Kill all instances of a given program and return the number of instances killed.
 
 **`sys.permissions(drive[, perms]): perms`**  
 Get/set permissions for a given drive. `perms` is the sum of the corresponding values listed below.
