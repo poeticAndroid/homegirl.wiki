@@ -1,5 +1,7 @@
 The display system of Homegirl consists of a tree of viewports. The top level of viewports are screens which are layered on top of each other. Each screen be configured in different screen modes and color depths and can have their own tree of viewports which inherit the pixel resolution and colors of the screen.
 
+The first screen created since console startup will become the main screen. Any program can create viewports (to make windows) on the main screen. With the right permission, programs can also manage the main screen by passing `nil` as the `view` parameter in most of these functions.
+
 Creating and removing viewports
 -------------------------------
 **`view.newscreen(mode, colorbits): view`**  
@@ -32,8 +34,8 @@ Remove and forget about given viewport.
 
 Managing viewports
 ------------------
-**`view.screenmode(view, mode, colorbits)`**  
-If given viewport is a screen, this will change its screen mode and colorbits.
+**`view.screenmode(view[, mode, colorbits]): mode, colorbits`**  
+If given viewport is a screen, this will get/set its screen mode and colorbits.
 
 **`view.active([view]): view`**  
 Get/set the currently active viewport.
@@ -52,6 +54,12 @@ Get/set whether given viewport has input focus.
 
 **`view.zindex(view[, index]): index`**  
 Get/set the z-index of given viewport. `0` sends the viewport to the back of its parent. `-1` brings it to the front.
+
+**`view.children(view): views[]`**  
+Get all sub-viewports of given viewport.
+
+**`view.owner(view): programname`**  
+Get the programname of the program that created the given viewport.
 
 **`view.attribute(view, name[, value]): value`**  
 Get/set a given attribute of a given viewport.
