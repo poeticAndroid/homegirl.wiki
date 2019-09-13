@@ -23,3 +23,6 @@ Draw a rectangle filled with the current foreground color.
 
 **`gfx.line(x1, y1, x2, y2)`**  
 Draw a line with the current foreground color.
+
+**`gfx.tri(x1, y1, x2, y2, x3, y3)`**  
+Draw a filled triangle with the current foreground color.
