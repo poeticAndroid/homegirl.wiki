@@ -4,8 +4,8 @@ Homegirl uses GIF files as fonts. Each character is stored as a frame and the ch
 
 Managing fonts
 --------------
-**`text.loadfont(filename): font`**  
-Load a font and return it.
+**`text.loadfont(fontname): font`**  
+Load a font and return it. If `fontname` doesn't refer directly to a filename, it will search the program directory, the `fonts` folder on the root of the origin drive and `sys:` drive, in that order.
 
 **`text.forgetfont(font)`**  
 Forget about that font.
