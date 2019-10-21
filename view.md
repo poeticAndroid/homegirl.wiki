@@ -7,24 +7,24 @@ Creating and removing viewports
 **`view.newscreen(mode, colorbits): view`**  
 Create a new screen in given screen mode and colorbits, make it active and return it. The number of colors will be 2 raised to the power of `colorbits`.
 
-Mode | Width | Height | | Mode | Width | Height
------|-------|--------|-|------|-------|-------
-   0 |    80 |     45 | |   16 |    80 |    60
-   1 |   160 |     45 | |   17 |   160 |    60
-   2 |   320 |     45 | |   18 |   320 |    60
-   3 |   640 |     45 | |   19 |   640 |    60
-   4 |    80 |     90 | |   20 |    80 |   120
-   5 |   160 |     90 | |   21 |   160 |   120
-   6 |   320 |     90 | |   22 |   320 |   120
-   7 |   640 |     90 | |   23 |   640 |   120
-   8 |    80 |    180 | |   24 |    80 |   240
-   9 |   160 |    180 | |   25 |   160 |   240
-  10 |   320 |    180 | |   26 |   320 |   240
-  11 |   640 |    180 | |   27 |   640 |   240
-  12 |    80 |    360 | |   28 |    80 |   480
-  13 |   160 |    360 | |   29 |   160 |   480
-  14 |   320 |    360 | |   30 |   320 |   480
-  15 |   640 |    360 | |   31 |   640 |   480
+Mode | Width | Height 16:9 | Height 4:3 | Pixel size
+-----|-------|-------------|------------|-----------
+   0 |    80 |          45 |         60 |        8x8
+   1 |   160 |          45 |         60 |        4x8
+   2 |   320 |          45 |         60 |        2x8
+   3 |   640 |          45 |         60 |        1x8
+   4 |    80 |          90 |        120 |        8x4
+   5 |   160 |          90 |        120 |        4x4
+   6 |   320 |          90 |        120 |        2x4
+   7 |   640 |          90 |        120 |        1x4
+   8 |    80 |         180 |        240 |        8x2
+   9 |   160 |         180 |        240 |        4x2
+  10 |   320 |         180 |        240 |        2x2
+  11 |   640 |         180 |        240 |        1x2
+  12 |    80 |         360 |        480 |        8x1
+  13 |   160 |         360 |        480 |        4x1
+  14 |   320 |         360 |        480 |        2x1
+  15 |   640 |         360 |        480 |        1x1
 
 **`view.new(parentview, left, top, width, height): view`**  
 Create a new subviewport to given parent viewport, make it active and return it. If `parentview` is `nil`, then the viewport will be created on the main screen.
