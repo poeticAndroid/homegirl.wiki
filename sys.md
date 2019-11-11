@@ -34,7 +34,7 @@ Load and run given program independently of this program.
 Kill all instances of a given program and return the number of instances killed.
 
 **`sys.showbusy()`**  
-Show busy pointer until the end of the step.
+Show busy pointer for the rest of the step.
 
 **`sys.permissions(drive[, perms]): perms`**  
 Get/set permissions for a given drive. `perms` is the sum of the corresponding values listed below.
