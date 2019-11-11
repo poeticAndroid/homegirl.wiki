@@ -53,6 +53,9 @@ Copy the palette from a given image to the active screen. This only works if a s
 **`image.copypalette(img)`**  
 Copy the palette from the active screen to given image.
 
+**`image.busypointer(img, Xoffset, Yoffset)`**  
+Set the given image as busy pointer. Color palette works the same as with `image.pointer`.
+
 **`image.pointer(img, Xoffset, Yoffset)`**  
 Set the given image as mouse pointer for the active viewport. Only 4 color images are supported and the colors are automatically assigned to the following:
 
