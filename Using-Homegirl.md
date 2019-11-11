@@ -14,7 +14,7 @@ Configuration
 Homegirl is configured with a config file, discovered in the following order:
 
  1. specified as a command line argument. (filename has to end with `.json`)
- 2. `homegir.json` in the current working directory.
+ 2. `homegirl.json` in the current working directory.
  3. `%APPDATA%\Homegirl\config.json` if on Windows.
  4. `~/.config/Homegirl/config.json` or `config.json` in the current working directory if no home directory can be found.
 
