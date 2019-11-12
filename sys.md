@@ -33,7 +33,7 @@ Load and run given program independently of this program.
 **`sys.killall(programname): count`**  
 Kill all instances of a given program and return the number of instances killed.
 
-**`sys.showbusy()`**  
+**`sys.lookbusy()`**  
 Show busy pointer for the rest of the step.
 
 **`sys.permissions(drive[, perms]): perms`**  
