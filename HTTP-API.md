@@ -22,7 +22,7 @@ Creating directories
 --------------------
 Homegirl expects webservers, that support the `PUT` method, to recursively create any directories needed to write to the desired path. So to create a directory, Homegirl will simply write an empty file inside the directory and then delete it, so that only an empty directory remains. (Provided the directory wasn't already there.)
 
-Renaming files and directories
-------------------------------
+Renaming/moving files and directories
+-------------------------------------
 To rename files and directories, a `PATCH` request is issued to the URL that needs to be renamed, with a `Location` header that provides the new desired path. An error will result in trying to refetch both the old and new path.
 
