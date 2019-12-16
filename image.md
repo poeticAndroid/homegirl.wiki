@@ -36,6 +36,8 @@ Mode | Name | Effect
 4 | min     | lowest color index of source and destination apply
 5 | max     | highest color index of source and destination apply
 6 | add     | sum of source and destination apply
+7 | matchreplace | copy all pixels, matching the source color to the nearest in the palette  
+8 | matchmatte   | copy all but background pixels, matching the source color to the nearest in the palette  
 
 
 **`image.tri(img, x1,y1, x2,y2, x3,y3, imgx1,imgy1, imgx2,imgy2, imgx3,imgy3)`**  
