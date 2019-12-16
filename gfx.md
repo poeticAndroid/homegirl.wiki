@@ -12,6 +12,9 @@ Get/set the current foreground color of the active viewport.
 **`gfx.bgcolor([color]): color`**  
 Get/set the current background color of the active viewport.
 
+**`gfx.nearestcolor(r, g, b): color`**  
+Get the color nearest the given RGB values from the palette of the active viewport.
+
 **`gfx.pixel(x, y[, color]): color`**  
 Get/set the color of a given pixel in the active viewport.
 
