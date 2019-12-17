@@ -4,7 +4,7 @@ These functions require that a [screen or other viewport](view) is created and a
 Fill the entire active viewport with the current background color.
 
 **`gfx.palette(color[, red, green, blue]): red, green, blue`**  
-Get/set the RGB values of a given color index. Each value can range from 0 to 15. This only works if a screen is active.
+Get/set the RGB values of a given color index. Each value can range from 0 to 15.
 
 **`gfx.fgcolor([color]): color`**  
 Get/set the current foreground color of the active viewport.
