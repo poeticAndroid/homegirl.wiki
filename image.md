@@ -11,8 +11,8 @@ Read a GIF file and return a table of its frames.
 **`image.save(filename, img[]): success`**  
 Write a given table of images to a GIF file and return `true` if succesful.
 
-**`image.size(img): width, height`**  
-Get the width and height of a given image.
+**`image.size(img): width, height, colorbits`**  
+Get the width, height and number of colorbits of a given image.
 
 **`image.duration(img[, milliseconds]): milliseconds`**  
 Get/set the exposure time of a given image.
