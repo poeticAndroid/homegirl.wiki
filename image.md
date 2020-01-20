@@ -17,11 +17,24 @@ Get the width and height of a given image.
 **`image.colordepth(img): colorbits`**  
 Get the number of colorbits per pixel of a given image.
 
+**`image.forget(img)`**  
+Erase image from memory.
+
+
+Manipulating images
+-------------------
 **`image.duration(img[, milliseconds]): milliseconds`**  
 Get/set the exposure time of a given image.
 
-**`image.forget(img)`**  
-Erase image from memory.
+**`image.pixel(img, x, y[, color]): color`**  
+Get/set the color of a given pixel in a given image.
+
+**`image.palette(img, color[, red, green, blue]): red, green, blue`**  
+Get/set the RGB values of a given color index. Each value can range from 0 to 15.
+
+**`image.bgcolor(img, [color]): color`**  
+Get/set the current background color of a given image.
+
 
 Drawing images
 --------------
