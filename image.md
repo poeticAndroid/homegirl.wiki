@@ -32,7 +32,7 @@ Get/set the color of a given pixel in a given image.
 **`image.palette(img, color[, red, green, blue]): red, green, blue`**  
 Get/set the RGB values of a given color index. Each value can range from 0 to 15.
 
-**`image.bgcolor(img, [color]): color`**  
+**`image.bgcolor(img[, color]): color`**  
 Get/set the current background color of a given image.
 
 
