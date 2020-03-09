@@ -40,10 +40,41 @@ Drawing images
 --------------
 These functions require that a [screen or other viewport](view) is created and active.
 
-**`image.copymode([mode]): mode`**  
+**`image.copymode([mode, masked]): mode, masked`**  
 Get/set the current copy mode of the active viewport.
 
-
+Mode | Name | Effect
+-----|------|-------
+ 0|  zero       | always index 0
+ 1|  conNonimpl | dest </- src
+ 2|  and        | dest `&` src
+ 3|  source     | always source index (default mode)
+ 4|  matNonimpl | dest -/> src
+ 5|  xor        | dest `^` src
+ 6|  dest       | always destination index
+ 7|  or         | dest `|` src
+ 8|  not        | inverts destination index
+ 9|  min        | lowest index of destination or source
+10|  max        | highest index of destination or source
+11|  average    | average index of destination or source
+12|  add        | sum of destination and source index
+13|  subtract   | destination index minus source index
+14|  multiply   | product of destination and source index
+15|  divide     | destination index divided by source index
+16|  bgcolor,         | always background index
+17|  fgcolor,         | always foreground index
+18|  srcbgColor,      | always background color of source
+20|  sourceColor,     | always source color
+21|  darkerColor,     | darkest combination of destination and source colors
+22|  lighterColor,    | lightest combination of destination and source colors
+23|  averageColor,    | average of destination and source colors
+24|  addColor,        | sum of destination and source colors (capped at white)
+25|  subtractColor,   | destination color minus source color (capped at black)
+26|  multiplyColor,   | product of destination and source colors
+28|  hueColor,        | destination color with the hue of source color
+29|  saturationColor, | destination color with the saturation of source color
+30|  lightnessColor,  | destination color with the lightness of source color
+31|  graynessColor,   | destination color with the saturation and lightness of source color
 
 
 **`image.tri(img, x1,y1, x2,y2, x3,y3, imgx1,imgy1, imgx2,imgy2, imgx3,imgy3)`**  
