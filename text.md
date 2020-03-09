@@ -14,7 +14,7 @@ Printing text on the screen
 ---------------------------
 These functions require that a [screen or other viewport](view) is created and active.
 
-**`text.copymode([mode]): mode`**  
+**`text.copymode([mode, masked]): mode, masked`**  
 Get/set the [copy mode](image) regarding text. this is `2` by default.
 
 **`text.draw(text, font, x, y): width, height`**  
