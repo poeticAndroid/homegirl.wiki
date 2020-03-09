@@ -43,20 +43,7 @@ These functions require that a [screen or other viewport](view) is created and a
 **`image.copymode([mode]): mode`**  
 Get/set the current copy mode of the active viewport.
 
-Mode | Name | Effect
------|------|-------
-0 | replace | copy all pixels  
-1 | matte   | copy all but background pixels  
-2 | color   | draw all but background pixels in foreground color
-3 | xor     | XOR source pixels to destination pixels
-4 | min     | lowest color index of source and destination apply
-5 | max     | highest color index of source and destination apply
-6 | add     | sum of source and destination apply
-7 | matchReplace | copy all pixels, matching the source color to the nearest in the palette  
-8 | matchMatte   | copy all but background pixels, matching the source color to the nearest in the palette  
-9 | averageColor | average source and destination color  
-10 | darkerColor | darker of source and destination color  
-11 | lighterColor | lighter of source and destination color  
+
 
 
 **`image.tri(img, x1,y1, x2,y2, x3,y3, imgx1,imgy1, imgx2,imgy2, imgx3,imgy3)`**  
