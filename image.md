@@ -41,7 +41,7 @@ Drawing images
 These functions require that a [screen or other viewport](view) is created and active.
 
 **`image.copymode([mode, masked]): mode, masked`**  
-Get/set the current copy mode of the active viewport.
+Get/set the current copy mode of the active viewport. If `masked` is `true` then all background pixels from source will not be copied.
 
 Mode | Name | Effect
 -----|------|-------
