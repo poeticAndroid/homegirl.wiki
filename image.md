@@ -47,12 +47,12 @@ Mode | Name | Effect
 -----|------|-------
  0|  zero       | always index 0
  1|  conNonimpl | dest </- src
- 2|  and        | dest `&` src
+ 2|  and        | dest and src
  3|  source     | always source index (default mode)
  4|  matNonimpl | dest -/> src
- 5|  xor        | dest `^` src
+ 5|  xor        | dest xor src
  6|  dest       | always destination index
- 7|  or         | dest `|` src
+ 7|  or         | dest or src
  8|  not        | inverts destination index
  9|  min        | lowest index of destination or source
 10|  max        | highest index of destination or source
