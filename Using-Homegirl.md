@@ -6,6 +6,7 @@ Key | Action
 ----|---------
 F7  | Auto-resize and center window
 F8  | Sync audio buffer
+F9  | Toggle CRT filter
 F11 | Toggle Fullscreen
 F12 | Open config folder
 
